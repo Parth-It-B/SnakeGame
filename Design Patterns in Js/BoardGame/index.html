@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Board Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main>
+        <section class="game-container">
+
+            <div class="top-bar">
+                <div class="info-box">
+                    <h3>High Score: <span id="high-score">0</span></h3>
+                </div>
+
+                <div class="info-box">
+                    <h3>Score: <span id="score">0</span></h3>
+                </div>
+
+                <div class="info-box">
+                    <h3>Time: <span id="time">00:00</span></h3>
+                </div>
+            </div>
+
+            <div class="game-board">
+                
+            </div>
+
+            <div class="Modak" id="startModal">
+                <div class="start-game">
+                    <h3> Start the Game </h3>
+                     <button class="btn-start">Start Game</button>
+                </div>
+            </div>
+
+            <div class="Modak" id="gameOverModal" style="display: none;">
+                <div class="game-over">
+                    <h3>Game Over!</h3>
+                    <p>Your Score: <span id="finalScore">0</span></p>
+                    <button class="btn-restart">Restart Game</button>
+                </div>
+            </div>
+
+        </section>
+        <script src ="script.js"></script>
+    </main>
+
+</body>
+</html>
+
+<!--awards app is for best frontend--> 
+<!--Digital Ocean is for hosting backend best server -->

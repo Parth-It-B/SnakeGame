@@ -1,0 +1,38 @@
+.footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+}
+.menu{
+	list-style-type:devanagari;
+}
+
+.pk{
+	color: black;
+	width: 400px;
+	height:400px;
+	font-size: large;
+}
+.in-stock{
+	border:2px dotted black ;	
+}
+.out-of-stock{
+	border:2px dotted black;
+}
+#mocha{
+	color: red;
+}
+.div-image{
+	height: 100%;
+	width: 100%;
+}
+table,th,td{
+	border:2px solid black;
+}
